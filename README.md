@@ -105,7 +105,7 @@
     <h2>Certifications</h2>
     <ul>
       <li>NC II Computer & Hardware Servicing – Lakewood College (2013)</li>
-      <li>Programming NCIV – Uni-cyber College (2009)</li>
+      <li>Programming NCIV – Uni-cyber-College (2009)</li>
       <li>Global Language Communication – ePerformax (2013)</li>
     </ul>
   </section>
